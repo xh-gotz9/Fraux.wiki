@@ -1,7 +1,7 @@
 Welcome to the Fraux wiki!
 
 # What's Fraux?
-Fraux is a bencoding codec library. It provides support to debencod, edit, encode bencoding data.
+Fraux is a bencoding codec library. It provides support to decode, edit, encode bencoding data.
 
 The name is from my favorite character in game <Granblue Fantasy>.
 
